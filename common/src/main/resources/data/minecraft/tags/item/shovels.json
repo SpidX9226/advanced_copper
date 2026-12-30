@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "advanced_copper:copper_shovel",
+    "advanced_copper:exposed_copper_shovel",
+    "advanced_copper:weathered_copper_shovel",
+    "advanced_copper:oxidized_copper_shovel"
+  ]
+}

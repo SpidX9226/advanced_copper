@@ -1,26 +1,15 @@
-# eclipse
-bin
-*.launch
-.settings
-.metadata
-.classpath
-.project
-
-# idea
-out
+.gradle/
+build/
+run/
+runs/
+out/
+bin/
+.idea/
+*.iml
 *.ipr
 *.iws
-*.iml
-.idea
-
-# gradle
-build
-.gradle
-
-# other
-eclipse
-run
-runs
-run-data
-
-repo
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store

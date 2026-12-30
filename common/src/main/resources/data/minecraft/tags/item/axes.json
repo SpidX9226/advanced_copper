@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "advanced_copper:copper_axe",
+    "advanced_copper:exposed_copper_axe",
+    "advanced_copper:weathered_copper_axe",
+    "advanced_copper:oxidized_copper_axe"
+  ]
+}

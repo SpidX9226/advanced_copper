@@ -1,0 +1,13 @@
+architectury {
+    common(rootProject.enabled_platforms.split(","))
+}
+
+loom {
+    accessWidenerPath = file("src/main/resources/${rootProject.mod_id}.accesswidener")
+}
+
+dependencies {
+    // Only for the @Environment annotation and Mixin. Do NOT use other Fabric Loader classes in common.
+    modImplementation "net.fabricmc:fabric-loader:${rootProject.fabric_loader_version}"
+    modImplementation "dev.architectury:architectury:${rootProject.architectury_api_version}"
+}

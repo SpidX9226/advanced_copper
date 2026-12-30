@@ -1,0 +1,36 @@
+{
+  "block.copper_battery.charge": {
+    "subtitle": "subtitles.advanced_copper.copper_battery.charge",
+    "sounds": [
+      "advanced_copper:block/copper_battery/charge1",
+      "advanced_copper:block/copper_battery/charge2"
+    ]
+  },
+  "block.copper_battery.discharge": {
+    "subtitle": "subtitles.advanced_copper.copper_battery.discharge",
+    "sounds": [
+      "advanced_copper:block/copper_battery/discharge1",
+      "advanced_copper:block/copper_battery/discharge2"
+    ]
+  },
+  "block.copper_battery.strike": {
+    "subtitle": "subtitles.advanced_copper.copper_battery.strike",
+    "sounds": [
+      "advanced_copper:block/copper_battery/strike"
+    ]
+  },
+  "block.copper_battery.shock": {
+    "subtitle": "subtitles.advanced_copper.copper_battery.shock",
+    "sounds": [
+      "advanced_copper:block/copper_battery/shock1",
+      "advanced_copper:block/copper_battery/shock2",
+      "advanced_copper:block/copper_battery/shock3"
+    ]
+  },
+  "block.copper_battery.hum": {
+    "subtitle": "subtitles.advanced_copper.copper_battery.hum",
+    "sounds": [
+      "advanced_copper:block/copper_battery/hum"
+    ]
+  }
+}

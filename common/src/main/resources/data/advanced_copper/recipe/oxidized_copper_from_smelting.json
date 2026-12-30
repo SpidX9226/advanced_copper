@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredient": [
+    {
+      "item": "advanced_copper:oxidized_copper_pickaxe"
+    },
+    {
+      "item": "advanced_copper:oxidized_copper_shovel"
+    },
+    {
+      "item": "advanced_copper:oxidized_copper_axe"
+    },
+    {
+      "item": "advanced_copper:oxidized_copper_hoe"
+    },
+    {
+      "item": "advanced_copper:oxidized_copper_sword"
+    }
+  ],
+  "result": {
+    "id": "advanced_copper:oxidized_copper_nugget"
+  }
+}
