@@ -1,6 +1,5 @@
 package net.spidx.advanced_copper_mod.block;
 
-import net.minecraft.client.renderer.blockentity.BlockEntityRenderers;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.block.*;
@@ -13,7 +12,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import net.spidx.advanced_copper_mod.AdvancedCopperMod;
 import net.spidx.advanced_copper_mod.block.custom.*;
 
-public class ModBlocks extends BlockEntityRenderers {
+public class ModBlocks {
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(AdvancedCopperMod.MOD_ID);
 
     public static final DeferredBlock<WeatheredProductionFurnaceBlock> PRODUCTION_FURNACE_BLOCK = BLOCKS.register(
@@ -32,49 +31,76 @@ public class ModBlocks extends BlockEntityRenderers {
                     .setId(ResourceKey.create(Registries.BLOCK, registryName)))
     );
     public static final DeferredBlock<WeatheredProductionFurnaceBlock> OXIDIZED_PRODUCTION_FURNACE_BLOCK = BLOCKS.register(
-            "oxidized_production_furnace", registryName -> new WeatheredProductionFurnaceBlock(WeatheringCopper.WeatherState.WEATHERED, BlockBehaviour.Properties.ofFullCopy(Blocks.BLAST_FURNACE)
+            "oxidized_production_furnace", registryName -> new WeatheredProductionFurnaceBlock(WeatheringCopper.WeatherState.OXIDIZED, BlockBehaviour.Properties.ofFullCopy(Blocks.BLAST_FURNACE)
                     .requiresCorrectToolForDrops()
                     .setId(ResourceKey.create(Registries.BLOCK, registryName)))
     );
 
+    public static final DeferredBlock<ProductionFurnaceBlock> WAXED_PRODUCTION_FURNACE_BLOCK = BLOCKS.register(
+            "waxed_production_furnace", registryName -> new ProductionFurnaceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BLAST_FURNACE)
+                    .requiresCorrectToolForDrops()
+                    .setId(ResourceKey.create(Registries.BLOCK, registryName)))
+    );
+    public static final DeferredBlock<ProductionFurnaceBlock> WAXED_EXPOSED_PRODUCTION_FURNACE_BLOCK = BLOCKS.register(
+            "waxed_exposed_production_furnace", registryName -> new ProductionFurnaceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BLAST_FURNACE)
+                    .requiresCorrectToolForDrops()
+                    .setId(ResourceKey.create(Registries.BLOCK, registryName)))
+    );
+    public static final DeferredBlock<ProductionFurnaceBlock> WAXED_WEATHERED_PRODUCTION_FURNACE_BLOCK = BLOCKS.register(
+            "waxed_weathered_production_furnace", registryName -> new ProductionFurnaceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BLAST_FURNACE)
+                    .requiresCorrectToolForDrops()
+                    .setId(ResourceKey.create(Registries.BLOCK, registryName)))
+    );
+    public static final DeferredBlock<ProductionFurnaceBlock> WAXED_OXIDIZED_PRODUCTION_FURNACE_BLOCK = BLOCKS.register(
+            "waxed_oxidized_production_furnace", registryName -> new ProductionFurnaceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BLAST_FURNACE)
+                    .requiresCorrectToolForDrops()
+                    .setId(ResourceKey.create(Registries.BLOCK, registryName)))
+    );
+
+    public static final DeferredBlock<CopperBatteryBlock> COPPER_BATTERY_BLOCK = BLOCKS.register(
+            "copper_battery", registryName -> new CopperBatteryBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_BLOCK)
+                    .lightLevel(state -> state.getValue(CopperBatteryBlock.CHARGE_LEVEL) * 2)
+                    .setId(ResourceKey.create(Registries.BLOCK, registryName)))
+    );
+
     public static final DeferredBlock<IronBarsBlock> WAXED_COPPER_BARS_BLOCK = BLOCKS.register(
-            "waxed_copper_bars", resourceLocation -> new IronBarsBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK)
+            "waxed_copper_bars", resourceLocation -> new IronBarsBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS)
                     .requiresCorrectToolForDrops()
                     .setId(ResourceKey.create(Registries.BLOCK, resourceLocation)))
     );
     public static final DeferredBlock<IronBarsBlock> WAXED_EXPOSED_COPPER_BARS_BLOCK = BLOCKS.register(
-            "waxed_exposed_copper_bars", resourceLocation -> new IronBarsBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK)
+            "waxed_exposed_copper_bars", resourceLocation -> new IronBarsBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS)
                     .requiresCorrectToolForDrops()
                     .setId(ResourceKey.create(Registries.BLOCK, resourceLocation)))
     );
     public static final DeferredBlock<IronBarsBlock> WAXED_WEATHERED_COPPER_BARS_BLOCK = BLOCKS.register(
-            "waxed_weathered_copper_bars", resourceLocation -> new IronBarsBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK)
+            "waxed_weathered_copper_bars", resourceLocation -> new IronBarsBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS)
                     .requiresCorrectToolForDrops()
                     .setId(ResourceKey.create(Registries.BLOCK, resourceLocation)))
     );
     public static final DeferredBlock<IronBarsBlock> WAXED_OXIDIZED_COPPER_BARS_BLOCK = BLOCKS.register(
-            "waxed_oxidized_copper_bars", resourceLocation -> new IronBarsBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK)
+            "waxed_oxidized_copper_bars", resourceLocation -> new IronBarsBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS)
                     .requiresCorrectToolForDrops()
                     .setId(ResourceKey.create(Registries.BLOCK, resourceLocation)))
     );
 
     public static final DeferredBlock<CopperBarsBlock> COPPER_BARS_BLOCK = BLOCKS.register(
-            "copper_bars", registryName -> new CopperBarsBlock(WeatheringCopper.WeatherState.UNAFFECTED, BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK)
+            "copper_bars", registryName -> new CopperBarsBlock(WeatheringCopper.WeatherState.UNAFFECTED, BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS)
                     .requiresCorrectToolForDrops()
                     .setId(ResourceKey.create(Registries.BLOCK, registryName)))
     );
     public static final DeferredBlock<CopperBarsBlock> EXPOSED_COPPER_BARS_BLOCK = BLOCKS.register(
-            "exposed_copper_bars", registryName -> new CopperBarsBlock(WeatheringCopper.WeatherState.EXPOSED, BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK)
+            "exposed_copper_bars", registryName -> new CopperBarsBlock(WeatheringCopper.WeatherState.EXPOSED, BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS)
                     .requiresCorrectToolForDrops()
                     .setId(ResourceKey.create(Registries.BLOCK, registryName)))
     );
     public static final DeferredBlock<CopperBarsBlock> WEATHERED_COPPER_BARS_BLOCK = BLOCKS.register(
-            "weathered_copper_bars", registryName -> new CopperBarsBlock(WeatheringCopper.WeatherState.WEATHERED, BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK)
+            "weathered_copper_bars", registryName -> new CopperBarsBlock(WeatheringCopper.WeatherState.WEATHERED, BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS)
                     .requiresCorrectToolForDrops()
                     .setId(ResourceKey.create(Registries.BLOCK, registryName)))
     );
     public static final DeferredBlock<CopperBarsBlock> OXIDIZED_COPPER_BARS_BLOCK = BLOCKS.register(
-            "oxidized_copper_bars", registryName -> new CopperBarsBlock(WeatheringCopper.WeatherState.OXIDIZED, BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK)
+            "oxidized_copper_bars", registryName -> new CopperBarsBlock(WeatheringCopper.WeatherState.OXIDIZED, BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS)
                     .requiresCorrectToolForDrops()
                     .setId(ResourceKey.create(Registries.BLOCK, registryName)))
     );

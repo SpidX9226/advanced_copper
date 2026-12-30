@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "advanced_copper:block/copper_battery_top",
+    "side": "advanced_copper:block/copper_battery_side_2"
+  }
+}

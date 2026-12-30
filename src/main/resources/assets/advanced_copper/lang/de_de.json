@@ -7,5 +7,6 @@
   "item.advanced_copper.copper_axe": "Kupferaxt",
   "item.advanced_copper.copper_shovel": "Kupferschaufel",
   "item.advanced_copper.copper_hoe": "Kupferhacke",
-  "creative_tab.advanced_copper.advanced_copper_tab": "Copper++"
+  "creative_tab.advanced_copper.advanced_copper_tab": "Copper++",
+  "container.advanced_copper.production_furnace": "Produktionsofen"
 }

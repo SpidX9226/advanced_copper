@@ -1,5 +1,6 @@
 {
   "creative_tab.advanced_copper.advanced_copper_tab": "Copper++",
+  "container.advanced_copper.production_furnace": "Производственная печь",
 
   "block.advanced_copper.copper_bars": "Медные прутья",
   "block.advanced_copper.waxed_copper_bars": "Вощёные медные прутья",
@@ -8,7 +9,7 @@
   "block.advanced_copper.weathered_copper_bars": "Состаренные медные прутья",
   "block.advanced_copper.waxed_weathered_copper_bars": "Вощёные состаренные медные прутья",
   "block.advanced_copper.oxidized_copper_bars": "Окисленные медные прутья",
-  "block.advanced_copper.waxed_oxidized_copper_bars": "Вощёные Oxidized медные прутья",
+  "block.advanced_copper.waxed_oxidized_copper_bars": "Вощёные окисленные медные прутья",
 
   "item.advanced_copper.exposed_copper_ingot": "Потемневший медный слиток",
   "item.advanced_copper.weathered_copper_ingot": "Состаренный медный слиток",
@@ -23,7 +24,7 @@
   "item.advanced_copper.exposed_copper_axe": "Потемневший медный топор",
   "item.advanced_copper.exposed_copper_shovel": "Потемневшая медная лопата",
   "item.advanced_copper.exposed_copper_hoe": "Потемневшая медная мотыга",
-  "item.advanced_copper.weathered_copper_sword": "Состарееный медный меч",
+  "item.advanced_copper.weathered_copper_sword": "Состаренный медный меч",
   "item.advanced_copper.weathered_copper_pickaxe": "Состаренная медная кирка",
   "item.advanced_copper.weathered_copper_axe": "Состаренный медный топор",
   "item.advanced_copper.weathered_copper_shovel": "Состаренная медная лопата",
@@ -37,5 +38,31 @@
   "block.advanced_copper.production_furnace": "Производственная печь",
   "block.advanced_copper.exposed_production_furnace": "Потемневшая производственная печь",
   "block.advanced_copper.weathered_production_furnace": "Состаренная производственная печь",
-  "block.advanced_copper.oxidized_production_furnace": "Окисленная производственная печь"
+  "block.advanced_copper.oxidized_production_furnace": "Окисленная производственная печь",
+
+  "item.advanced_copper.copper_nugget": "Кусочек меди",
+  "item.advanced_copper.exposed_copper_nugget": "Потемневший кусочек меди",
+  "item.advanced_copper.weathered_copper_nugget": "Состаренный кусочек меди",
+  "item.advanced_copper.oxidized_copper_nugget": "Окисленный кусочек меди",
+  "item.advanced_copper.rabbit_stew_in_copper": "Тушённый кролик в меди",
+  "item.advanced_copper.waxedator": "Вощитель",
+  "block.advanced_copper.waxed_production_furnace": "Вощёная производственная печь",
+  "block.advanced_copper.waxed_exposed_production_furnace": "Вощёная потемневшая производственная печь",
+  "block.advanced_copper.waxed_weathered_production_furnace": "Вощёная состаренная производственная печь",
+  "block.advanced_copper.waxed_oxidized_production_furnace": "Вощёная окисленная производственная печь",
+
+  "block.advanced_copper.copper_battery": "Медная батарея",
+  "tooltip.advanced_copper.copper_battery.charge": "Заряд: %s / %s",
+  "tooltip.advanced_copper.copper_battery.charging": "Заряжается от громоотвода или медными слитками (крадучись)",
+  "tooltip.advanced_copper.copper_battery.restoring": "Используйте окисленный медный предмет, чтобы восстановить его",
+  "tooltip.advanced_copper.copper_battery.furnace": "Питает соседние производственные печи",
+  "tooltip.advanced_copper.copper_battery.water": "Бьёт током через воду, которой касается",
+  "tooltip.advanced_copper.copper_battery.magnet": "Притягивает предметы при подаче сигнала красного камня",
+  "death.attack.advanced_copper.electric_shock": "%1$s погиб от удара током",
+  "death.attack.advanced_copper.electric_shock.player": "%1$s погиб от удара током, сражаясь с %2$s",
+  "subtitles.advanced_copper.copper_battery.charge": "Медная батарея заряжается",
+  "subtitles.advanced_copper.copper_battery.discharge": "Медная батарея разряжается",
+  "subtitles.advanced_copper.copper_battery.strike": "Медная батарея поражена молнией",
+  "subtitles.advanced_copper.copper_battery.shock": "Медная батарея бьёт током",
+  "subtitles.advanced_copper.copper_battery.hum": "Медная батарея гудит"
 }

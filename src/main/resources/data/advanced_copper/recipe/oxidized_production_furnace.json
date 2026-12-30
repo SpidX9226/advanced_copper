@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": "minecraft:oxidized_copper_block",
+    "#": "minecraft:oxidized_copper",
     "I": "minecraft:cobbled_deepslate",
     "X": "minecraft:furnace"
   },

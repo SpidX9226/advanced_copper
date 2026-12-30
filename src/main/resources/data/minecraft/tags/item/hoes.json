@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "advanced_copper:copper_hoe",
+    "advanced_copper:exposed_copper_hoe",
+    "advanced_copper:weathered_copper_hoe",
+    "advanced_copper:oxidized_copper_hoe"
+  ]
+}
