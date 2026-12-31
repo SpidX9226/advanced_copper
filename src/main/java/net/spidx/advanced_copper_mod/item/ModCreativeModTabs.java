@@ -26,6 +26,14 @@ public class ModCreativeModTabs {
                         output.accept(ModItems.WEATHERED_COPPER_INGOT.get());
                         output.accept(ModItems.OXIDIZED_COPPER_INGOT.get());
 
+                        output.accept(ModItems.COPPER_NUGGET.get());
+                        output.accept(ModItems.EXPOSED_COPPER_NUGGET.get());
+                        output.accept(ModItems.WEATHERED_COPPER_NUGGET.get());
+                        output.accept(ModItems.OXIDIZED_COPPER_NUGGET.get());
+
+                        output.accept(ModItems.WAXEDATOR.get());
+                        output.accept(ModItems.RABBIT_STEW_IN_COPPER.get());
+
                         output.accept(ModItems.COPPER_SWORD.get());
                         output.accept(ModItems.COPPER_PICKAXE.get());
                         output.accept(ModItems.COPPER_AXE.get());
@@ -54,6 +62,13 @@ public class ModCreativeModTabs {
                         output.accept(ModItems.EXPOSED_PRODUCTION_FURNACE.get());
                         output.accept(ModItems.WEATHERED_PRODUCTION_FURNACE.get());
                         output.accept(ModItems.OXIDIZED_PRODUCTION_FURNACE.get());
+
+                        output.accept(ModItems.WAXED_PRODUCTION_FURNACE.get());
+                        output.accept(ModItems.WAXED_EXPOSED_PRODUCTION_FURNACE.get());
+                        output.accept(ModItems.WAXED_WEATHERED_PRODUCTION_FURNACE.get());
+                        output.accept(ModItems.WAXED_OXIDIZED_PRODUCTION_FURNACE.get());
+
+                        output.accept(ModItems.COPPER_BATTERY.get());
 
                         output.accept(ModItems.COPPER_BARS.get());
                         output.accept(ModItems.EXPOSED_COPPER_BARS.get());

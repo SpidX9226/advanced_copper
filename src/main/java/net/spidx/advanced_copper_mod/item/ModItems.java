@@ -9,9 +9,12 @@ import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.spidx.advanced_copper_mod.AdvancedCopperMod;
 import net.spidx.advanced_copper_mod.block.ModBlocks;
+import net.spidx.advanced_copper_mod.item.custom.CopperBatteryItem;
+import net.spidx.advanced_copper_mod.item.custom.ModConsumables;
+import net.spidx.advanced_copper_mod.item.custom.ModFoods;
 import net.spidx.advanced_copper_mod.item.custom.ModToolMaterials;
+import net.spidx.advanced_copper_mod.item.custom.WaxedatorItem;
 
-import javax.xml.crypto.Data;
 
 public class ModItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(AdvancedCopperMod.MOD_ID);
@@ -20,6 +23,16 @@ public class ModItems {
     public static final DeferredItem<Item> EXPOSED_COPPER_INGOT = ITEMS.registerItem("exposed_copper_ingot", Item::new);
     public static final DeferredItem<Item> WEATHERED_COPPER_INGOT = ITEMS.registerItem("weathered_copper_ingot", Item::new);
     public static final DeferredItem<Item> OXIDIZED_COPPER_INGOT = ITEMS.registerItem("oxidized_copper_ingot", Item::new);
+
+    // NUGGETS
+    public static final DeferredItem<Item> COPPER_NUGGET = ITEMS.registerItem("copper_nugget", Item::new);
+    public static final DeferredItem<Item> EXPOSED_COPPER_NUGGET = ITEMS.registerItem("exposed_copper_nugget", Item::new);
+    public static final DeferredItem<Item> WEATHERED_COPPER_NUGGET = ITEMS.registerItem("weathered_copper_nugget", Item::new);
+    public static final DeferredItem<Item> OXIDIZED_COPPER_NUGGET = ITEMS.registerItem("oxidized_copper_nugget", Item::new);
+
+    public static final DeferredItem<WaxedatorItem> WAXEDATOR = ITEMS.registerItem("waxedator", WaxedatorItem::new, new Item.Properties().repairable(Items.COPPER_INGOT));
+    public static final DeferredItem<Item> RABBIT_STEW_IN_COPPER = ITEMS.registerItem("rabbit_stew_in_copper", Item::new,
+            new Item.Properties().food(ModFoods.RABBIT_STEW_IN_COPPER, ModConsumables.RABBIT_STEW_IN_COPPER));
 
     // TOOLS:
     // COPPER
@@ -148,6 +161,12 @@ public class ModItems {
     public static final DeferredItem<BlockItem> OXIDIZED_PRODUCTION_FURNACE = ITEMS.registerSimpleBlockItem("oxidized_production_furnace",ModBlocks.OXIDIZED_PRODUCTION_FURNACE_BLOCK, new Item.Properties());
 
 
+    public static final DeferredItem<BlockItem> WAXED_PRODUCTION_FURNACE = ITEMS.registerSimpleBlockItem("waxed_production_furnace",ModBlocks.WAXED_PRODUCTION_FURNACE_BLOCK, new Item.Properties());
+    public static final DeferredItem<BlockItem> WAXED_EXPOSED_PRODUCTION_FURNACE = ITEMS.registerSimpleBlockItem("waxed_exposed_production_furnace",ModBlocks.WAXED_EXPOSED_PRODUCTION_FURNACE_BLOCK, new Item.Properties());
+    public static final DeferredItem<BlockItem> WAXED_WEATHERED_PRODUCTION_FURNACE = ITEMS.registerSimpleBlockItem("waxed_weathered_production_furnace",ModBlocks.WAXED_WEATHERED_PRODUCTION_FURNACE_BLOCK, new Item.Properties());
+    public static final DeferredItem<BlockItem> WAXED_OXIDIZED_PRODUCTION_FURNACE = ITEMS.registerSimpleBlockItem("waxed_oxidized_production_furnace",ModBlocks.WAXED_OXIDIZED_PRODUCTION_FURNACE_BLOCK, new Item.Properties());
+    public static final DeferredItem<CopperBatteryItem> COPPER_BATTERY = ITEMS.registerItem("copper_battery",
+            properties -> new CopperBatteryItem(ModBlocks.COPPER_BATTERY_BLOCK.get(), properties.useBlockDescriptionPrefix()));
     public static final DeferredItem<BlockItem> COPPER_BARS = ITEMS.registerSimpleBlockItem("copper_bars",ModBlocks.COPPER_BARS_BLOCK, new Item.Properties());
     public static final DeferredItem<BlockItem> EXPOSED_COPPER_BARS = ITEMS.registerSimpleBlockItem("exposed_copper_bars",ModBlocks.EXPOSED_COPPER_BARS_BLOCK, new Item.Properties());
     public static final DeferredItem<BlockItem> WEATHERED_COPPER_BARS = ITEMS.registerSimpleBlockItem("weathered_copper_bars",ModBlocks.WEATHERED_COPPER_BARS_BLOCK, new Item.Properties());

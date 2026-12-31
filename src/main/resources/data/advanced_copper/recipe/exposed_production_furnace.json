@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": "minecraft:exposed_copper_block",
+    "#": "minecraft:exposed_copper",
     "I": "minecraft:cobbled_deepslate",
     "X": "minecraft:furnace"
   },

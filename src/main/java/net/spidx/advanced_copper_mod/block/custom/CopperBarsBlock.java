@@ -40,7 +40,7 @@ public class CopperBarsBlock extends IronBarsBlock implements WeatheringCopper {
 
     @Override
     protected boolean isRandomlyTicking(BlockState state) {
-        return true;
+        return this.weatherState != WeatheringCopper.WeatherState.OXIDIZED;
     }
 
     public WeatheringCopper.WeatherState getAge() {

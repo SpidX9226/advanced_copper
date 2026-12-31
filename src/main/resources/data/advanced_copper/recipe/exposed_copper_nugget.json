@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "advanced_copper:exposed_copper_ingot"
+  ],
+  "result": {
+    "count": 9,
+    "id": "advanced_copper:exposed_copper_nugget"
+  }
+}

@@ -17,6 +17,6 @@ public class ModRecipeSerializer {
             DeferredRegister.create(Registries.RECIPE_SERIALIZER, AdvancedCopperMod.MOD_ID);
 
     public static final Supplier<RecipeSerializer<FusionRecipe>> FUSION_RECIPE = RECIPE_SERIALIZER.register(
-            "fusion", registerName -> new AbstractCookingRecipe.Serializer<>(FusionRecipe::new, 100)
+            "fusion", registerName -> new AbstractCookingRecipe.Serializer<>(FusionRecipe::new, FusionRecipe.DEFAULT_COOKING_TIME)
     );
 }

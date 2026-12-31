@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "minecraft:rabbit_stew",
+    "*": "minecraft:copper_ingot",
+    "-": "advanced_copper:copper_nugget"
+  },
+  "pattern": [
+    "-*-",
+    "*#*",
+    "-*-"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advanced_copper:rabbit_stew_in_copper"
+  }
+}
