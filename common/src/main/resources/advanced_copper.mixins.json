@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "net.spidx.advanced_copper_mod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "mixins": [
+    "ItemEntityMixin"
+  ],
+  "client": [
+    "ClientRecipeBookMixin",
+    "RecipeBookComponentMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

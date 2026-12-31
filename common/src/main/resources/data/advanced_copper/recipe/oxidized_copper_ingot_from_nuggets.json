@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "oxidized_copper_ingot",
+  "key": {
+    "#": {
+      "item": "advanced_copper:oxidized_copper_nugget"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advanced_copper:oxidized_copper_ingot"
+  }
+}
