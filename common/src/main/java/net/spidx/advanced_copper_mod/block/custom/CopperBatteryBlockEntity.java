@@ -47,7 +47,7 @@ import java.util.Set;
  * A charged battery also shocks everything in the water it touches, and attracts items while it has a redstone signal.
  */
 public class CopperBatteryBlockEntity extends BlockEntity {
-    public static final int CAPACITY = 60;
+    public static final int CAPACITY = 64;
     /** How long one charge runs a production furnace, enough for two items by default. */
     public static final int FURNACE_TICKS_PER_CHARGE = 200;
 
